@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- ESTE ES EL TEMA QUE CONTROLA TODA LA ACTIONBAR -->
+    <style name="AppTheme" parent="Theme.AppCompat.Light.DarkActionBar">
+
+        <!-- COLOR DE LA BARRA SUPERIOR (ACTIONBAR) -->
+        <item name="colorPrimary">#FF6200EE</item>      <!-- Morado 500 -->
+
+        <!-- COLOR DE LA BARRA DE ESTADO (STATUS BAR - donde están las notificaciones) -->
+        <item name="colorPrimaryDark">#FF3700B3</item>  <!-- Morado 700 (más oscuro) -->
+
+        <!-- COLOR DE ACENTO (para botones, switches, etc.) -->
+        <item name="colorAccent">#FF03DAC5</item>       <!-- Turquesa -->
+
+        <!-- COLOR DEL TEXTO EN LA ACTIONBAR (título "Entrenamiento") -->
+        <item name="android:textColorPrimary">@android:color/white</item>
+
+        <!-- COLOR DEL TEXTO SECUNDARIO (subtítulos) -->
+        <item name="android:textColorSecondary">@android:color/white</item>
+
+        <!-- PARA VERSIONES NUEVAS DE ANDROID -->
+        <item name="android:statusBarColor">#FF3700B3</item>
+
+    </style>
+</resources>
